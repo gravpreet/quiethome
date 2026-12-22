@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets"
+        id="http://local/quiethome" version="0.3.0" viewmodes="maximized">
+    <!-- package id must be exactly 10 alphanumeric chars; keep stable across updates -->
+    <tizen:application id="QuietHome0.Launcher" package="QuietHome0" required_version="3.0"/>
+    <content src="index.html"/>
+    <icon src="icon.png"/>
+    <name>Start</name>
+
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920"/>
+
+    <!-- Minimal privileges. Network is limited to the two widget hosts below
+         (also enforced by the CSP in index.html). Nothing else is reachable. -->
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <access origin="https://api.open-meteo.com" subdomains="false"/>
+    <access origin="https://site.api.espn.com" subdomains="false"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.launch"/>
+    <tizen:privilege name="http://tizen.org/privilege/application.info"/>
+    <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+    <!-- HDMI tiles: select the input, then hand off to the TV viewer -->
+    <tizen:privilege name="http://tizen.org/privilege/tv.window"/>
+
+    <tizen:profile name="tv-samsung"/>
+    <tizen:setting screen-orientation="landscape" context-menu="disable"
+                   background-support="disable" encryption="disable"
+                   install-location="auto" hwkey-event="enable"/>
+</widget>

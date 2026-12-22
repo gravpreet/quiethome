@@ -1,0 +1,33 @@
+# Personal settings: never commit
+.env
+.env.*
+!.env.example
+src/js/config.js
+
+# Build output (signed package contains your certificate)
+build/
+dist/
+*.wgt
+
+# Signing material
+*.p12
+*.pfx
+*.pem
+*.key
+*.cer
+*.crt
+signature*.xml
+author-signature.xml
+profiles.xml
+.tizen-studio-data/
+
+# Screenshots from tools/shot.mjs
+*.png
+!src/icon.png
+!docs/*.png
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+node_modules/

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'none'; font-src 'self'; connect-src https://api.open-meteo.com https://site.api.espn.com">
+<title>Start</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="evening">
+  <div class="aurora" id="aurora-a"></div>
+  <div class="aurora" id="aurora-b"></div>
+  <div id="shade"></div>
+
+  <div id="stage">
+    <header>
+      <div id="clock">--:--</div>
+      <div id="greeting"></div>
+      <div id="date"></div>
+      <div id="weather" hidden></div>
+    </header>
+
+    <main>
+      <section id="home-view">
+        <h2>Your apps</h2>
+        <div class="grid" id="pinned"></div>
+        <div id="scores" hidden></div>
+      </section>
+
+      <section id="all-view" hidden>
+        <h2>All apps</h2>
+        <div class="grid scroll" id="all"></div>
+      </section>
+    </main>
+
+    <footer id="hint"></footer>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/platform.js"></script>
+  <script src="js/widgets.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

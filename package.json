@@ -1,0 +1,15 @@
+{
+  "name": "quiethome-tv-dev",
+  "private": true,
+  "description": "Lint tools only. The launcher itself has no dependencies.",
+  "type": "commonjs",
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "eslint-plugin-no-unsanitized": "4.1.5",
+    "globals": "17.15.1"
+  }
+}
