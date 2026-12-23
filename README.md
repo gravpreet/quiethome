@@ -4,6 +4,8 @@ A minimal home screen for Samsung Tizen TVs: big clock, your apps, your HDMI inp
 weather and NBA scores. No ads, no Samsung TV Plus, no tracking, and nothing else running in the
 background.
 
+This is a finished, read-only copy, so issues and pull requests are closed. Fork it to make it your own.
+
 Built for a Samsung TV (Tizen 4.0) where Samsung's own home screen was slow, cluttered
 and kept opening TV Plus. It should work on most Samsung TVs from 2017 on, but it has only been
 tested on one model.

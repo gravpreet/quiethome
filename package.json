@@ -1,5 +1,5 @@
 {
-  "name": "quiethome-tv-dev",
+  "name": "quiethome-dev",
   "private": true,
   "description": "Lint tools only. The launcher itself has no dependencies.",
   "type": "commonjs",
